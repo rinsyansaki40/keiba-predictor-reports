@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>競馬予測レポート 2026-12-13(午前)</title>
+<style>
+  :root {
+    --bg: #f7f7f5; --fg: #1a1a1a; --card-bg: #ffffff; --border: #e0e0dc;
+    --accent: #b3311f; --muted: #6b6b68; --good: #1f7a3f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #161614; --fg: #ececea; --card-bg: #211f1c; --border: #3a3733; --muted: #a3a09b; --good: #4ecb7c; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 16px; background: var(--bg); color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", sans-serif;
+    line-height: 1.5; max-width: 640px; margin-left: auto; margin-right: auto;
+  }
+  h1 { font-size: 1.3rem; margin-bottom: 4px; }
+  h2 { font-size: 1.05rem; border-bottom: 2px solid var(--accent); padding-bottom: 6px; margin-top: 28px; }
+  .subtitle { color: var(--muted); font-size: 0.85rem; margin-bottom: 20px; }
+  .pick-card {
+    background: var(--card-bg); border: 1px solid var(--border); border-radius: 10px;
+    padding: 12px 14px; margin-top: 10px;
+  }
+  .pick-head { display: flex; justify-content: space-between; font-size: 0.85rem; color: var(--muted); }
+  .pick-body { margin-top: 6px; font-size: 1.05rem; font-weight: 600; }
+  .pick-body .bet-type { color: var(--accent); margin-right: 8px; }
+  .pick-foot { margin-top: 8px; display: flex; gap: 14px; font-size: 0.85rem; color: var(--muted); flex-wrap: wrap; }
+  .pick-foot .stake { color: var(--good); font-weight: 600; }
+  .race-block {
+    border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px;
+    margin-top: 10px; background: var(--card-bg);
+  }
+  .race-block-head { font-weight: 600; }
+  .honmei { font-size: 0.9rem; color: var(--muted); margin: 4px 0; }
+  .no-rec { color: var(--muted); font-style: italic; }
+  table { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: 0.85rem; }
+  th, td { text-align: left; padding: 4px 6px; border-bottom: 1px solid var(--border); }
+  .odds-detail, .ref-detail { margin-top: 8px; font-size: 0.85rem; color: var(--muted); }
+  .odds-detail summary, .ref-detail summary { cursor: pointer; }
+  .niche-box { margin-top: 8px; border: 1px solid #b58900; border-radius: 6px; padding: 6px 8px; background: rgba(181,137,0,0.06); }
+  .niche-head { font-size: 0.82rem; font-weight: 600; color: #b58900; }
+  .niche-table { margin-top: 4px; }
+  .niche-reason { font-size: 0.78rem; color: var(--muted); }
+  .niche-total { font-weight: 400; color: var(--muted); }
+  .runner-box { margin-top: 8px; border: 1px dashed var(--muted); border-radius: 6px; padding: 6px 8px; }
+  .runner-head { font-size: 0.82rem; font-weight: 600; color: var(--muted); }
+  .conf-line { margin: 2px 0 4px; }
+  .conf-tag { font-size: 0.72rem; padding: 1px 6px; border-radius: 10px; }
+  .conf-high { background: rgba(38,139,210,0.14); color: #268bd2; }
+  .conf-mid { background: rgba(133,153,0,0.14); color: #859900; }
+  .ai-detail { margin-top: 8px; font-size: 0.85rem; }
+  .ai-detail summary { cursor: pointer; color: var(--muted); }
+  .ai-table td:first-child { font-weight: 700; }
+  .ai-table tr.ai-disagree { background: rgba(203,75,22,0.07); }
+</style>
+</head>
+<body>
+  <h1>競馬予測レポート</h1>
+  <div class="subtitle">2026-12-13(午前) ／ 予算5,000円(均等分割)</div>
+  
+        <section>
+          <h2>本日買うべきレース</h2>
+          <p class="no-rec">本日は推奨できる馬券がありませんでした。</p>
+        </section>
+        
+  <section>
+    <h2>全レースのおすすめ買い目</h2>
+    
+    <div class="race-block">
+      <div class="race-block-head">09:40 2歳未勝利(中京1R)</div>
+      <p class='conf-line'><span class='conf-tag conf-high' title='exp_011: 未勝利/新馬/ダートは win AUC 0.85+(5窓で安定)'>AI精度: 高</span></p>
+      <p class='honmei'>◎本命: 12 ミール</p>
+      
+      <p class='no-rec'>推奨馬券なし</p>
+      <div class='runner-box'><div class='runner-head'>参考買い目(上限外 / 期待値1以上・賭け金なし)</div><table class='ref-table'><thead><tr><th>券種</th><th>買い目</th><th>推定オッズ</th><th>EV</th><th>区分</th></tr></thead><tbody><tr><td>馬単</td><td>7-&gt;5 パクスフェリーチェ-&gt;ヴェールダムール</td><td>21.8倍</td><td>1.14</td><td class='niche-reason'>期待値1以上(金額推奨対象外)</td></tr><tr><td>ワイド</td><td>5-12 ヴェールダムール・ミール</td><td>5.4倍</td><td>2.22</td><td class='niche-reason'>期待値1以上(金額推奨対象外)</td></tr></tbody></table></div>
+      <details class='ref-detail'><summary>参考: その他の券種(EV1未満)</summary><table class='ref-table'><thead><tr><th>券種</th><th>候補</th><th>推定オッズ</th><th>EV</th></tr></thead><tbody><tr><td>馬連</td><td>5-12 ヴェールダムール・ミール</td><td>4.4倍</td><td>0.92</td></tr><tr><td>三連複</td><td>5-6-7 ヴェールダムール・ハタシロサクラ・パクスフェリーチェ</td><td>27.9倍</td><td>0.87</td></tr><tr><td>三連単</td><td>12-&gt;6-&gt;5 ミール-&gt;ハタシロサクラ-&gt;ヴェールダムール</td><td>46.8倍</td><td>0.74</td></tr></tbody></table></details>
+      <details class='ai-detail' open><summary>AI予想(◎○▲ は総合確率順。「AI予想」列は市場を見ないモデルの評価順)</summary><table class='ai-table'><thead><tr><th></th><th>馬</th><th>AI予想</th><th>総合確率</th><th>予測オッズ</th><th>取得オッズ</th></tr></thead><tbody><tr><td>◎</td><td>12 ミール</td><td>1番手</td><td>28.7%</td><td>5.3倍</td><td>3.1倍</td></tr><tr><td>○</td><td>5 ヴェールダムール</td><td>2番手</td><td>17.3%</td><td>8.4倍</td><td>5.1倍</td></tr><tr><td>▲</td><td>7 パクスフェリーチェ</td><td>3番手</td><td>11.2%</td><td>20.7倍</td><td>9.4倍</td></tr><tr class='ai-disagree'><td></td><td>2 ドッカイッチャッテ</td><td>9番手</td><td>7.0%</td><td>90.5倍</td><td>7.9倍</td></tr><tr class='ai-disagree'><td></td><td>10 ヴェールネージュ</td><td>6番手</td><td>6.6%</td><td>54.8倍</td><td>10.4倍</td></tr><tr class='ai-disagree'><td></td><td>6 ハタシロサクラ</td><td>4番手</td><td>6.1%</td><td>32.7倍</td><td>17.8倍</td></tr><tr class='ai-disagree'><td></td><td>13 サンアンドスターズ</td><td>5番手</td><td>5.8%</td><td>44.4倍</td><td>13.6倍</td></tr><tr class='ai-disagree'><td></td><td>9 ミラクルケリー</td><td>7番手</td><td>4.3%</td><td>87.7倍</td><td>14.5倍</td></tr></tbody></table></details>
+    </div>
+    
+    <div class="race-block">
+      <div class="race-block-head">09:50 2歳未勝利(中山1R)</div>
+      <p class='conf-line'><span class='conf-tag conf-high' title='exp_011: 未勝利/新馬/ダートは win AUC 0.85+(5窓で安定)'>AI精度: 高</span></p>
+      <p class='honmei'>◎本命: 5 レグルステソーロ</p>
+      
+      <p class='no-rec'>推奨馬券なし</p>
+      <div class='runner-box'><div class='runner-head'>参考買い目(上限外 / 期待値1以上・賭け金なし)</div><table class='ref-table'><thead><tr><th>券種</th><th>買い目</th><th>推定オッズ</th><th>EV</th><th>区分</th></tr></thead><tbody><tr><td>ワイド</td><td>5-13 レグルステソーロ・ドッグズノーズ</td><td>12.3倍</td><td>1.96</td><td class='niche-reason'>期待値1以上(金額推奨対象外)</td></tr></tbody></table></div>
+      <details class='ref-detail'><summary>参考: その他の券種(EV1未満)</summary><table class='ref-table'><thead><tr><th>券種</th><th>候補</th><th>推定オッズ</th><th>EV</th></tr></thead><tbody><tr><td>馬連</td><td>10-11 オペラリリカ・サラサハヤブサ</td><td>23.9倍</td><td>0.85</td></tr><tr><td>馬単</td><td>5-&gt;9 レグルステソーロ-&gt;サザンマキシム</td><td>38.1倍</td><td>0.81</td></tr><tr><td>三連複</td><td>5-12-13 レグルステソーロ・タイセイリッター・ドッグズノーズ</td><td>66.9倍</td><td>0.86</td></tr><tr><td>三連単</td><td>13-&gt;5-&gt;10 ドッグズノーズ-&gt;レグルステソーロ-&gt;オペラリリカ</td><td>126.1倍</td><td>0.63</td></tr></tbody></table></details>
+      <details class='ai-detail' open><summary>AI予想(◎○▲ は総合確率順。「AI予想」列は市場を見ないモデルの評価順)</summary><table class='ai-table'><thead><tr><th></th><th>馬</th><th>AI予想</th><th>総合確率</th><th>予測オッズ</th><th>取得オッズ</th></tr></thead><tbody><tr><td>◎</td><td>5 レグルステソーロ</td><td>1番手</td><td>20.6%</td><td>3.2倍</td><td>4.1倍</td></tr><tr><td>○</td><td>13 ドッグズノーズ</td><td>3番手</td><td>16.9%</td><td>6.6倍</td><td>4.0倍</td></tr><tr class='ai-disagree'><td>▲</td><td>9 サザンマキシム</td><td>5番手</td><td>8.8%</td><td>8.9倍</td><td>7.9倍</td></tr><tr class='ai-disagree'><td></td><td>7 コックニー</td><td>6番手</td><td>8.4%</td><td>15.9倍</td><td>8.2倍</td></tr><tr><td></td><td>11 サラサハヤブサ</td><td>2番手</td><td>8.1%</td><td>6.8倍</td><td>16.6倍</td></tr><tr class='ai-disagree'><td></td><td>12 タイセイリッター</td><td>9番手</td><td>7.2%</td><td>27.5倍</td><td>8.7倍</td></tr><tr class='ai-disagree'><td></td><td>14 アルビオンライズ</td><td>8番手</td><td>7.0%</td><td>13.7倍</td><td>9.9倍</td></tr><tr class='ai-disagree'><td></td><td>10 オペラリリカ</td><td>4番手</td><td>6.8%</td><td>8.3倍</td><td>17.4倍</td></tr></tbody></table></details>
+    </div>
+    
+    <div class="race-block">
+      <div class="race-block-head">10:01 2歳未勝利(阪神1R)</div>
+      <p class='conf-line'><span class='conf-tag conf-high' title='exp_011: 未勝利/新馬/ダートは win AUC 0.85+(5窓で安定)'>AI精度: 高</span></p>
+      <p class='honmei'>◎本命: 8 オンアロール</p>
+      
+      <p class='no-rec'>推奨馬券なし</p>
+      <div class='runner-box'><div class='runner-head'>参考買い目(上限外 / 期待値1以上・賭け金なし)</div><table class='ref-table'><thead><tr><th>券種</th><th>買い目</th><th>推定オッズ</th><th>EV</th><th>区分</th></tr></thead><tbody><tr><td>ワイド</td><td>8-10 オンアロール・ドミナント</td><td>5.8倍</td><td>2.03</td><td class='niche-reason'>期待値1以上(金額推奨対象外)</td></tr></tbody></table></div>
+      <details class='ref-detail'><summary>参考: その他の券種(EV1未満)</summary><table class='ref-table'><thead><tr><th>券種</th><th>候補</th><th>推定オッズ</th><th>EV</th></tr></thead><tbody><tr><td>馬連</td><td>7-8 アンジュエール・オンアロール</td><td>7.6倍</td><td>0.86</td></tr><tr><td>馬単</td><td>8-&gt;1 オンアロール-&gt;メイショウアンブル</td><td>8.7倍</td><td>0.85</td></tr><tr><td>三連複</td><td>2-7-8 タマモウララカ・アンジュエール・オンアロール</td><td>69.4倍</td><td>0.88</td></tr><tr><td>三連単</td><td>8-&gt;1-&gt;7 オンアロール-&gt;メイショウアンブル-&gt;アンジュエール</td><td>30.2倍</td><td>0.71</td></tr></tbody></table></details>
+      <details class='ai-detail' open><summary>AI予想(◎○▲ は総合確率順。「AI予想」列は市場を見ないモデルの評価順)</summary><table class='ai-table'><thead><tr><th></th><th>馬</th><th>AI予想</th><th>総合確率</th><th>予測オッズ</th><th>取得オッズ</th></tr></thead><tbody><tr><td>◎</td><td>10 ドミナント</td><td>3番手</td><td>28.5%</td><td>3.9倍</td><td>2.2倍</td></tr><tr><td>○</td><td>1 メイショウアンブル</td><td>2番手</td><td>21.6%</td><td>4.1倍</td><td>3.3倍</td></tr><tr><td>▲</td><td>8 オンアロール</td><td>1番手</td><td>18.0%</td><td>3.0倍</td><td>9.7倍</td></tr><tr class='ai-disagree'><td></td><td>7 アンジュエール</td><td>4番手</td><td>14.1%</td><td>7.2倍</td><td>5.0倍</td></tr><tr class='ai-disagree'><td></td><td>3 フラジオレット</td><td>5番手</td><td>6.7%</td><td>10.1倍</td><td>14.1倍</td></tr><tr class='ai-disagree'><td></td><td>4 キミチャン</td><td>6番手</td><td>3.1%</td><td>29.4倍</td><td>32.4倍</td></tr><tr class='ai-disagree'><td></td><td>2 タマモウララカ</td><td>7番手</td><td>3.1%</td><td>52.4倍</td><td>21.9倍</td></tr><tr class='ai-disagree'><td></td><td>5 ルーディン</td><td>10番手</td><td>1.8%</td><td>95.2倍</td><td>32.0倍</td></tr></tbody></table></details>
+    </div>
+    
+    <div class="race-block">
+      <div class="race-block-head">10:10 2歳未勝利(中京2R)</div>
+      <p class='conf-line'><span class='conf-tag conf-high' title='exp_011: 未勝利/新馬/ダートは win AUC 0.85+(5窓で安定)'>AI精度: 高</span></p>
+      <p class='honmei'>◎本命: 13 シングインザレイン</p>
+      
+      <p class='no-rec'>推奨馬券なし</p>
+      <div class='runner-box'><div class='runner-head'>参考買い目(上限外 / 期待値1以上・賭け金なし)</div><table class='ref-table'><thead><tr><th>券種</th><th>買い目</th><th>推定オッズ</th><th>EV</th><th>区分</th></tr></thead><tbody><tr><td>ワイド</td><td>1-13 ヴァーヴイレヴン・シングインザレイン</td><td>6.0倍</td><td>2.06</td><td class='niche-reason'>期待値1以上(金額推奨対象外)</td></tr></tbody></table></div>
+      <details class='ref-detail'><summary>参考: その他の券種(EV1未満)</summary><table class='ref-table'><thead><tr><th>券種</th><th>候補</th><th>推定オッズ</th><th>EV</th></tr></thead><tbody><tr><td>馬連</td><td>13-15 シングインザレイン・クレセンティア</td><td>9.5倍</td><td>0.90</td></tr><tr><td>馬単</td><td>13-&gt;15 シングインザレイン-&gt;クレセンティア</td><td>16.9倍</td><td>0.95</td></tr><tr><td>三連複</td><td>5-13-15 アーバーバイティ・シングインザレイン・クレセンティア</td><td>58.4倍</td><td>0.86</td></tr><tr><td>三連単</td><td>1-&gt;13-&gt;12 ヴァーヴイレヴン-&gt;シングインザレイン-&gt;ソットマツモト</td><td>54.9倍</td><td>0.79</td></tr></tbody></table></details>
+      <details class='ai-detail' open><summary>AI予想(◎○▲ は総合確率順。「AI予想」列は市場を見ないモデルの評価順)</summary><table class='ai-table'><thead><tr><th></th><th>馬</th><th>AI予想</th><th>総合確率</th><th>予測オッズ</th><th>取得オッズ</th></tr></thead><tbody><tr><td>◎</td><td>1 ヴァーヴイレヴン</td><td>2番手</td><td>20.1%</td><td>6.7倍</td><td>3.9倍</td></tr><tr><td>○</td><td>13 シングインザレイン</td><td>1番手</td><td>19.9%</td><td>4.7倍</td><td>6.4倍</td></tr><tr class='ai-disagree'><td>▲</td><td>6 ギムナシオン</td><td>5番手</td><td>11.7%</td><td>12.6倍</td><td>5.6倍</td></tr><tr class='ai-disagree'><td></td><td>12 ソットマツモト</td><td>4番手</td><td>7.3%</td><td>20.3倍</td><td>12.3倍</td></tr><tr><td></td><td>15 クレセンティア</td><td>3番手</td><td>6.1%</td><td>18.7倍</td><td>24.1倍</td></tr><tr class='ai-disagree'><td></td><td>10 リラドンナ</td><td>8番手</td><td>5.9%</td><td>49.6倍</td><td>10.5倍</td></tr><tr class='ai-disagree'><td></td><td>14 シャイック</td><td>10番手</td><td>5.2%</td><td>61.9倍</td><td>12.4倍</td></tr><tr class='ai-disagree'><td></td><td>3 メイショウソウハ</td><td>6番手</td><td>4.8%</td><td>41.2倍</td><td>15.3倍</td></tr></tbody></table></details>
+    </div>
+    
+    <div class="race-block">
+      <div class="race-block-head">10:20 2歳未勝利(中山2R)</div>
+      <p class='conf-line'><span class='conf-tag conf-high' title='exp_011: 未勝利/新馬/ダートは win AUC 0.85+(5窓で安定)'>AI精度: 高</span></p>
+      <p class='honmei'>◎本命: 13 アウアリイ</p>
+      
+      <p class='no-rec'>推奨馬券なし</p>
+      <div class='runner-box'><div class='runner-head'>参考買い目(上限外 / 期待値1以上・賭け金なし)</div><table class='ref-table'><thead><tr><th>券種</th><th>買い目</th><th>推定オッズ</th><th>EV</th><th>区分</th></tr></thead><tbody><tr><td>ワイド</td><td>1-13 バックトゥザスター・アウアリイ</td><td>11.5倍</td><td>2.12</td><td class='niche-reason'>期待値1以上(金額推奨対象外)</td></tr></tbody></table></div>
+      <details class='ref-detail'><summary>参考: その他の券種(EV1未満)</summary><table class='ref-table'><thead><tr><th>券種</th><th>候補</th><th>推定オッズ</th><th>EV</th></tr></thead><tbody><tr><td>馬連</td><td>9-10 ジョワリヴレ・ユーサイコー</td><td>16.7倍</td><td>0.89</td></tr><tr><td>馬単</td><td>13-&gt;10 アウアリイ-&gt;ユーサイコー</td><td>21.2倍</td><td>0.86</td></tr><tr><td>三連複</td><td>8-9-13 ノーブルウィナー・ジョワリヴレ・アウアリイ</td><td>39.5倍</td><td>0.81</td></tr><tr><td>三連単</td><td>13-&gt;10-&gt;9 アウアリイ-&gt;ユーサイコー-&gt;ジョワリヴレ</td><td>91.8倍</td><td>0.87</td></tr></tbody></table></details>
+      <details class='ai-detail' open><summary>AI予想(◎○▲ は総合確率順。「AI予想」列は市場を見ないモデルの評価順)</summary><table class='ai-table'><thead><tr><th></th><th>馬</th><th>AI予想</th><th>総合確率</th><th>予測オッズ</th><th>取得オッズ</th></tr></thead><tbody><tr><td>◎</td><td>13 アウアリイ</td><td>1番手</td><td>19.1%</td><td>4.2倍</td><td>4.2倍</td></tr><tr class='ai-disagree'><td>○</td><td>9 ジョワリヴレ</td><td>4番手</td><td>17.9%</td><td>5.9倍</td><td>3.8倍</td></tr><tr><td>▲</td><td>10 ユーサイコー</td><td>2番手</td><td>15.0%</td><td>4.7倍</td><td>5.4倍</td></tr><tr><td></td><td>1 バックトゥザスター</td><td>3番手</td><td>11.8%</td><td>4.9倍</td><td>8.5倍</td></tr><tr class='ai-disagree'><td></td><td>3 レーヴデリオン</td><td>5番手</td><td>9.5%</td><td>7.8倍</td><td>8.8倍</td></tr><tr class='ai-disagree'><td></td><td>8 ノーブルウィナー</td><td>6番手</td><td>7.7%</td><td>12.0倍</td><td>9.9倍</td></tr><tr class='ai-disagree'><td></td><td>7 アルパイングリーン</td><td>7番手</td><td>4.8%</td><td>15.7倍</td><td>22.2倍</td></tr><tr class='ai-disagree'><td></td><td>11 トーセンルルド</td><td>8番手</td><td>3.6%</td><td>20.5倍</td><td>25.5倍</td></tr></tbody></table></details>
+    </div>
+    
+    <div class="race-block">
+      <div class="race-block-head">10:30 2歳未勝利(阪神2R)</div>
+      <p class='conf-line'><span class='conf-tag conf-high' title='exp_011: 未勝利/新馬/ダートは win AUC 0.85+(5窓で安定)'>AI精度: 高</span></p>
+      <p class='honmei'>◎本命: 7 ボーオーブ</p>
+      
+      <p class='no-rec'>推奨馬券なし</p>
+      <div class='runner-box'><div class='runner-head'>参考買い目(上限外 / 期待値1以上・賭け金なし)</div><table class='ref-table'><thead><tr><th>券種</th><th>買い目</th><th>推定オッズ</th><th>EV</th><th>区分</th></tr></thead><tbody><tr><td>馬連</td><td>7-9 ボーオーブ・チャンピオンリング</td><td>42.7倍</td><td>1.02</td><td class='niche-reason'>期待値1以上(金額推奨対象外)</td></tr><tr><td>ワイド</td><td>6-7 ノーマンデー・ボーオーブ</td><td>5.3倍</td><td>2.33</td><td class='niche-reason'>期待値1以上(金額推奨対象外)</td></tr></tbody></table></div>
+      <details class='ref-detail'><summary>参考: その他の券種(EV1未満)</summary><table class='ref-table'><thead><tr><th>券種</th><th>候補</th><th>推定オッズ</th><th>EV</th></tr></thead><tbody><tr><td>馬単</td><td>7-&gt;6 ボーオーブ-&gt;ノーマンデー</td><td>9.2倍</td><td>0.92</td></tr><tr><td>三連複</td><td>6-8-10 ノーマンデー・ジェリーロラム・パンプルネル</td><td>46.7倍</td><td>0.97</td></tr><tr><td>三連単</td><td>7-&gt;6-&gt;10 ボーオーブ-&gt;ノーマンデー-&gt;パンプルネル</td><td>20.2倍</td><td>0.82</td></tr></tbody></table></details>
+      <details class='ai-detail' open><summary>AI予想(◎○▲ は総合確率順。「AI予想」列は市場を見ないモデルの評価順)</summary><table class='ai-table'><thead><tr><th></th><th>馬</th><th>AI予想</th><th>総合確率</th><th>予測オッズ</th><th>取得オッズ</th></tr></thead><tbody><tr><td>◎</td><td>6 ノーマンデー</td><td>2番手</td><td>23.7%</td><td>4.2倍</td><td>3.2倍</td></tr><tr><td>○</td><td>7 ボーオーブ</td><td>1番手</td><td>23.2%</td><td>3.4倍</td><td>4.0倍</td></tr><tr class='ai-disagree'><td>▲</td><td>3 ブルーコメット</td><td>4番手</td><td>18.9%</td><td>5.6倍</td><td>3.8倍</td></tr><tr><td></td><td>10 パンプルネル</td><td>3番手</td><td>14.5%</td><td>5.6倍</td><td>7.8倍</td></tr><tr class='ai-disagree'><td></td><td>9 チャンピオンリング</td><td>6番手</td><td>4.1%</td><td>55.3倍</td><td>16.0倍</td></tr><tr class='ai-disagree'><td></td><td>8 ジェリーロラム</td><td>5番手</td><td>4.1%</td><td>39.1倍</td><td>17.7倍</td></tr><tr class='ai-disagree'><td></td><td>5 サンライズテンカ</td><td>8番手</td><td>4.0%</td><td>70.6倍</td><td>14.5倍</td></tr><tr class='ai-disagree'><td></td><td>2 ミラクルバローズ</td><td>9番手</td><td>2.7%</td><td>64.6倍</td><td>23.9倍</td></tr></tbody></table></details>
+    </div>
+    
+    <div class="race-block">
+      <div class="race-block-head">10:40 3歳以上1勝クラス(中京3R)</div>
+      <p class='conf-line'><span class='conf-tag conf-high' title='exp_011: 未勝利/新馬/ダートは win AUC 0.85+(5窓で安定)'>AI精度: 高</span></p>
+      <p class='honmei'>◎本命: 10 メイショウアボット</p>
+      
+      <p class='no-rec'>推奨馬券なし</p>
+      <div class='runner-box'><div class='runner-head'>参考買い目(上限外 / 期待値1以上・賭け金なし)</div><table class='ref-table'><thead><tr><th>券種</th><th>買い目</th><th>推定オッズ</th><th>EV</th><th>区分</th></tr></thead><tbody><tr><td>ワイド</td><td>10-11 メイショウアボット・バケラッタ</td><td>8.1倍</td><td>2.17</td><td class='niche-reason'>期待値1以上(金額推奨対象外)</td></tr></tbody></table></div>
+      <details class='ref-detail'><summary>参考: その他の券種(EV1未満)</summary><table class='ref-table'><thead><tr><th>券種</th><th>候補</th><th>推定オッズ</th><th>EV</th></tr></thead><tbody><tr><td>馬連</td><td>10-11 メイショウアボット・バケラッタ</td><td>7.2倍</td><td>0.83</td></tr><tr><td>馬単</td><td>10-&gt;11 メイショウアボット-&gt;バケラッタ</td><td>13.8倍</td><td>0.88</td></tr><tr><td>三連複</td><td>10-11-13 メイショウアボット・バケラッタ・コーシューパンジャ</td><td>36.1倍</td><td>0.92</td></tr><tr><td>三連単</td><td>11-&gt;10-&gt;2 バケラッタ-&gt;メイショウアボット-&gt;テンハートビート</td><td>77.1倍</td><td>0.67</td></tr></tbody></table></details>
+      <details class='ai-detail' open><summary>AI予想(◎○▲ は総合確率順。「AI予想」列は市場を見ないモデルの評価順)</summary><table class='ai-table'><thead><tr><th></th><th>馬</th><th>AI予想</th><th>総合確率</th><th>予測オッズ</th><th>取得オッズ</th></tr></thead><tbody><tr><td>◎</td><td>10 メイショウアボット</td><td>1番手</td><td>18.3%</td><td>3.9倍</td><td>5.4倍</td></tr><tr><td>○</td><td>4 タガノシルフィー</td><td>2番手</td><td>16.4%</td><td>4.0倍</td><td>5.5倍</td></tr><tr><td>▲</td><td>11 バケラッタ</td><td>3番手</td><td>12.6%</td><td>5.2倍</td><td>8.8倍</td></tr><tr class='ai-disagree'><td></td><td>5 ロードヴェルテクス</td><td>9番手</td><td>11.2%</td><td>65.8倍</td><td>4.6倍</td></tr><tr class='ai-disagree'><td></td><td>12 レピュニット</td><td>5番手</td><td>9.8%</td><td>13.3倍</td><td>7.1倍</td></tr><tr class='ai-disagree'><td></td><td>2 テンハートビート</td><td>4番手</td><td>6.9%</td><td>8.8倍</td><td>16.2倍</td></tr><tr class='ai-disagree'><td></td><td>6 レイズレガシー</td><td>6番手</td><td>6.8%</td><td>14.0倍</td><td>10.6倍</td></tr><tr class='ai-disagree'><td></td><td>13 コーシューパンジャ</td><td>7番手</td><td>5.5%</td><td>24.3倍</td><td>13.5倍</td></tr></tbody></table></details>
+    </div>
+    
+    <div class="race-block">
+      <div class="race-block-head">10:50 2歳未勝利(中山3R)</div>
+      <p class='conf-line'><span class='conf-tag conf-high' title='exp_011: 未勝利/新馬/ダートは win AUC 0.85+(5窓で安定)'>AI精度: 高</span></p>
+      <p class='honmei'>◎本命: 4 プラチナリーフ</p>
+      
+      <p class='no-rec'>推奨馬券なし</p>
+      <div class='runner-box'><div class='runner-head'>参考買い目(上限外 / 期待値1以上・賭け金なし)</div><table class='ref-table'><thead><tr><th>券種</th><th>買い目</th><th>推定オッズ</th><th>EV</th><th>区分</th></tr></thead><tbody><tr><td>ワイド</td><td>4-16 プラチナリーフ・ニシノサキガケ</td><td>5.3倍</td><td>1.97</td><td class='niche-reason'>期待値1以上(金額推奨対象外)</td></tr></tbody></table></div>
+      <details class='ref-detail'><summary>参考: その他の券種(EV1未満)</summary><table class='ref-table'><thead><tr><th>券種</th><th>候補</th><th>推定オッズ</th><th>EV</th></tr></thead><tbody><tr><td>馬連</td><td>2-4 リュウゴリーベ・プラチナリーフ</td><td>23.9倍</td><td>0.84</td></tr><tr><td>馬単</td><td>4-&gt;7 プラチナリーフ-&gt;スクリプトール</td><td>24.3倍</td><td>0.87</td></tr><tr><td>三連複</td><td>4-5-7 プラチナリーフ・ソヴリンゲート・スクリプトール</td><td>29.6倍</td><td>0.84</td></tr><tr><td>三連単</td><td>16-&gt;4-&gt;7 ニシノサキガケ-&gt;プラチナリーフ-&gt;スクリプトール</td><td>56.9倍</td><td>0.80</td></tr></tbody></table></details>
+      <details class='ai-detail' open><summary>AI予想(◎○▲ は総合確率順。「AI予想」列は市場を見ないモデルの評価順)</summary><table class='ai-table'><thead><tr><th></th><th>馬</th><th>AI予想</th><th>総合確率</th><th>予測オッズ</th><th>取得オッズ</th></tr></thead><tbody><tr><td>◎</td><td>16 ニシノサキガケ</td><td>2番手</td><td>30.4%</td><td>3.8倍</td><td>2.2倍</td></tr><tr><td>○</td><td>4 プラチナリーフ</td><td>1番手</td><td>24.0%</td><td>3.2倍</td><td>4.1倍</td></tr><tr><td>▲</td><td>5 ソヴリンゲート</td><td>3番手</td><td>16.3%</td><td>7.9倍</td><td>4.0倍</td></tr><tr class='ai-disagree'><td></td><td>10 パラダイムシフト</td><td>5番手</td><td>4.9%</td><td>36.2倍</td><td>16.2倍</td></tr><tr class='ai-disagree'><td></td><td>15 アリソウミ</td><td>8番手</td><td>3.8%</td><td>33.6倍</td><td>23.6倍</td></tr><tr class='ai-disagree'><td></td><td>2 リュウゴリーベ</td><td>7番手</td><td>3.7%</td><td>16.7倍</td><td>24.1倍</td></tr><tr class='ai-disagree'><td></td><td>7 スクリプトール</td><td>4番手</td><td>3.7%</td><td>13.4倍</td><td>46.8倍</td></tr><tr class='ai-disagree'><td></td><td>9 ヤマトリンカーン</td><td>9番手</td><td>3.5%</td><td>33.1倍</td><td>25.7倍</td></tr></tbody></table></details>
+    </div>
+    
+    <div class="race-block">
+      <div class="race-block-head">11:00 2歳未勝利(阪神3R)</div>
+      <p class='conf-line'><span class='conf-tag conf-high' title='exp_011: 未勝利/新馬/ダートは win AUC 0.85+(5窓で安定)'>AI精度: 高</span></p>
+      <p class='honmei'>◎本命: 7 モンテカルロ</p>
+      
+      <p class='no-rec'>推奨馬券なし</p>
+      <div class='runner-box'><div class='runner-head'>参考買い目(上限外 / 期待値1以上・賭け金なし)</div><table class='ref-table'><thead><tr><th>券種</th><th>買い目</th><th>推定オッズ</th><th>EV</th><th>区分</th></tr></thead><tbody><tr><td>ワイド</td><td>7-9 モンテカルロ・ミルトサクセス</td><td>5.0倍</td><td>2.24</td><td class='niche-reason'>期待値1以上(金額推奨対象外)</td></tr></tbody></table></div>
+      <details class='ref-detail'><summary>参考: その他の券種(EV1未満)</summary><table class='ref-table'><thead><tr><th>券種</th><th>候補</th><th>推定オッズ</th><th>EV</th></tr></thead><tbody><tr><td>馬連</td><td>6-9 ユイノキャッツアイ・ミルトサクセス</td><td>16.6倍</td><td>0.94</td></tr><tr><td>馬単</td><td>7-&gt;6 モンテカルロ-&gt;ユイノキャッツアイ</td><td>6.2倍</td><td>0.97</td></tr><tr><td>三連複</td><td>7-9-12 モンテカルロ・ミルトサクセス・ウィザードシチー</td><td>32.4倍</td><td>0.86</td></tr><tr><td>三連単</td><td>7-&gt;6-&gt;11 モンテカルロ-&gt;ユイノキャッツアイ-&gt;プッシュバーン</td><td>44.1倍</td><td>0.73</td></tr></tbody></table></details>
+      <details class='ai-detail' open><summary>AI予想(◎○▲ は総合確率順。「AI予想」列は市場を見ないモデルの評価順)</summary><table class='ai-table'><thead><tr><th></th><th>馬</th><th>AI予想</th><th>総合確率</th><th>予測オッズ</th><th>取得オッズ</th></tr></thead><tbody><tr><td>◎</td><td>7 モンテカルロ</td><td>1番手</td><td>49.9%</td><td>1.8倍</td><td>1.5倍</td></tr><tr><td>○</td><td>6 ユイノキャッツアイ</td><td>3番手</td><td>12.6%</td><td>6.6倍</td><td>6.7倍</td></tr><tr><td>▲</td><td>9 ミルトサクセス</td><td>2番手</td><td>8.4%</td><td>7.1倍</td><td>18.0倍</td></tr><tr class='ai-disagree'><td></td><td>3 サンダージョー</td><td>4番手</td><td>6.1%</td><td>12.2倍</td><td>12.0倍</td></tr><tr class='ai-disagree'><td></td><td>5 ダディーズレガリア</td><td>6番手</td><td>4.9%</td><td>17.4倍</td><td>15.2倍</td></tr><tr class='ai-disagree'><td></td><td>11 プッシュバーン</td><td>5番手</td><td>3.9%</td><td>32.7倍</td><td>23.4倍</td></tr><tr class='ai-disagree'><td></td><td>12 ウィザードシチー</td><td>7番手</td><td>3.5%</td><td>50.4倍</td><td>17.8倍</td></tr><tr class='ai-disagree'><td></td><td>4 ノヴァカーラ</td><td>12番手</td><td>2.3%</td><td>87.9倍</td><td>24.9倍</td></tr></tbody></table></details>
+    </div>
+    
+    <div class="race-block">
+      <div class="race-block-head">11:10 2歳未勝利(中京4R)</div>
+      <p class='conf-line'><span class='conf-tag conf-high' title='exp_011: 未勝利/新馬/ダートは win AUC 0.85+(5窓で安定)'>AI精度: 高</span></p>
+      <p class='honmei'>◎本命: 10 シホノノービレ</p>
+      
+      <p class='no-rec'>推奨馬券なし</p>
+      <div class='runner-box'><div class='runner-head'>参考買い目(上限外 / 期待値1以上・賭け金なし)</div><table class='ref-table'><thead><tr><th>券種</th><th>買い目</th><th>推定オッズ</th><th>EV</th><th>区分</th></tr></thead><tbody><tr><td>馬単</td><td>10-&gt;12 シホノノービレ-&gt;ミラクルミナクル</td><td>6.4倍</td><td>1.08</td><td class='niche-reason'>期待値1以上(金額推奨対象外)</td></tr><tr><td>三連複</td><td>3-12-13 トーアロイガル・ミラクルミナクル・リカジョンファンク</td><td>82.6倍</td><td>1.05</td><td class='niche-reason'>期待値1以上(金額推奨対象外)</td></tr><tr><td>ワイド</td><td>10-12 シホノノービレ・ミラクルミナクル</td><td>4.8倍</td><td>2.25</td><td class='niche-reason'>期待値1以上(金額推奨対象外)</td></tr></tbody></table></div>
+      <details class='ref-detail'><summary>参考: その他の券種(EV1未満)</summary><table class='ref-table'><thead><tr><th>券種</th><th>候補</th><th>推定オッズ</th><th>EV</th></tr></thead><tbody><tr><td>馬連</td><td>10-12 シホノノービレ・ミラクルミナクル</td><td>3.7倍</td><td>0.92</td></tr><tr><td>三連単</td><td>10-&gt;12-&gt;8 シホノノービレ-&gt;ミラクルミナクル-&gt;ダルマッコ</td><td>16.0倍</td><td>0.89</td></tr></tbody></table></details>
+      <details class='ai-detail' open><summary>AI予想(◎○▲ は総合確率順。「AI予想」列は市場を見ないモデルの評価順)</summary><table class='ai-table'><thead><tr><th></th><th>馬</th><th>AI予想</th><th>総合確率</th><th>予測オッズ</th><th>取得オッズ</th></tr></thead><tbody><tr><td>◎</td><td>10 シホノノービレ</td><td>1番手</td><td>45.6%</td><td>2.4倍</td><td>1.6倍</td></tr><tr><td>○</td><td>12 ミラクルミナクル</td><td>2番手</td><td>15.1%</td><td>4.5倍</td><td>6.3倍</td></tr><tr><td>▲</td><td>8 ダルマッコ</td><td>3番手</td><td>11.4%</td><td>8.1倍</td><td>9.0倍</td></tr><tr class='ai-disagree'><td></td><td>13 リカジョンファンク</td><td>4番手</td><td>7.2%</td><td>9.7倍</td><td>14.3倍</td></tr><tr class='ai-disagree'><td></td><td>3 トーアロイガル</td><td>5番手</td><td>4.1%</td><td>14.5倍</td><td>29.2倍</td></tr><tr class='ai-disagree'><td></td><td>11 ゲットザピーク</td><td>7番手</td><td>3.3%</td><td>47.5倍</td><td>19.2倍</td></tr><tr class='ai-disagree'><td></td><td>2 コスモコジオスコ</td><td>6番手</td><td>2.9%</td><td>25.8倍</td><td>36.8倍</td></tr><tr class='ai-disagree'><td></td><td>17 スナークルーベンス</td><td>11番手</td><td>2.2%</td><td>150.3倍</td><td>24.4倍</td></tr></tbody></table></details>
+    </div>
+    
+    <div class="race-block">
+      <div class="race-block-head">11:30 2歳未勝利(阪神4R)</div>
+      <p class='conf-line'><span class='conf-tag conf-high' title='exp_011: 未勝利/新馬/ダートは win AUC 0.85+(5窓で安定)'>AI精度: 高</span></p>
+      <p class='honmei'>◎本命: 11 ダノンデスティニー</p>
+      
+      <p class='no-rec'>推奨馬券なし</p>
+      <div class='runner-box'><div class='runner-head'>参考買い目(上限外 / 期待値1以上・賭け金なし)</div><table class='ref-table'><thead><tr><th>券種</th><th>買い目</th><th>推定オッズ</th><th>EV</th><th>区分</th></tr></thead><tbody><tr><td>ワイド</td><td>2-11 ノイエルング・ダノンデスティニー</td><td>4.6倍</td><td>2.14</td><td class='niche-reason'>期待値1以上(金額推奨対象外)</td></tr></tbody></table></div>
+      <details class='ref-detail'><summary>参考: その他の券種(EV1未満)</summary><table class='ref-table'><thead><tr><th>券種</th><th>候補</th><th>推定オッズ</th><th>EV</th></tr></thead><tbody><tr><td>馬連</td><td>8-11 ブブカ・ダノンデスティニー</td><td>11.2倍</td><td>0.84</td></tr><tr><td>馬単</td><td>11-&gt;8 ダノンデスティニー-&gt;ブブカ</td><td>19.8倍</td><td>0.91</td></tr><tr><td>三連複</td><td>1-6-8 ウンメイ・ヒロノリホープ・ブブカ</td><td>57.5倍</td><td>0.96</td></tr><tr><td>三連単</td><td>11-&gt;2-&gt;1 ダノンデスティニー-&gt;ノイエルング-&gt;ウンメイ</td><td>29.3倍</td><td>0.76</td></tr></tbody></table></details>
+      <details class='ai-detail' open><summary>AI予想(◎○▲ は総合確率順。「AI予想」列は市場を見ないモデルの評価順)</summary><table class='ai-table'><thead><tr><th></th><th>馬</th><th>AI予想</th><th>総合確率</th><th>予測オッズ</th><th>取得オッズ</th></tr></thead><tbody><tr><td>◎</td><td>2 ノイエルング</td><td>2番手</td><td>38.2%</td><td>2.7倍</td><td>1.7倍</td></tr><tr><td>○</td><td>11 ダノンデスティニー</td><td>1番手</td><td>24.0%</td><td>2.6倍</td><td>4.0倍</td></tr><tr><td>▲</td><td>6 ヒロノリホープ</td><td>3番手</td><td>14.0%</td><td>5.3倍</td><td>6.1倍</td></tr><tr class='ai-disagree'><td></td><td>8 ブブカ</td><td>5番手</td><td>7.2%</td><td>10.8倍</td><td>14.4倍</td></tr><tr class='ai-disagree'><td></td><td>1 ウンメイ</td><td>4番手</td><td>6.4%</td><td>8.9倍</td><td>19.7倍</td></tr><tr class='ai-disagree'><td></td><td>7 マサノブルスカイ</td><td>6番手</td><td>2.8%</td><td>30.8倍</td><td>32.2倍</td></tr><tr class='ai-disagree'><td></td><td>10 ノトコンゴウ</td><td>9番手</td><td>2.3%</td><td>81.4倍</td><td>25.4倍</td></tr><tr class='ai-disagree'><td></td><td>5 メイプルルビー</td><td>8番手</td><td>1.6%</td><td>60.4倍</td><td>49.9倍</td></tr></tbody></table></details>
+    </div>
+    
+    <div class="race-block">
+      <div class="race-block-head">12:00 2歳新馬(中京5R)</div>
+      <p class='conf-line'><span class='conf-tag conf-high' title='exp_011: 未勝利/新馬/ダートは win AUC 0.85+(5窓で安定)'>AI精度: 高</span></p>
+      <p class='honmei'>◎本命: 2 ダブルマチュアード</p>
+      
+      <p class='no-rec'>推奨馬券なし</p>
+      <div class='runner-box'><div class='runner-head'>参考買い目(上限外 / 期待値1以上・賭け金なし)</div><table class='ref-table'><thead><tr><th>券種</th><th>買い目</th><th>推定オッズ</th><th>EV</th><th>区分</th></tr></thead><tbody><tr><td>馬連</td><td>2-3 ダブルマチュアード・アマブレ</td><td>8.9倍</td><td>1.02</td><td class='niche-reason'>期待値1以上(金額推奨対象外)</td></tr><tr><td>ワイド</td><td>2-3 ダブルマチュアード・アマブレ</td><td>9.3倍</td><td>2.57</td><td class='niche-reason'>期待値1以上(金額推奨対象外)</td></tr></tbody></table></div>
+      <details class='ref-detail'><summary>参考: その他の券種(EV1未満)</summary><table class='ref-table'><thead><tr><th>券種</th><th>候補</th><th>推定オッズ</th><th>EV</th></tr></thead><tbody><tr><td>馬単</td><td>3-&gt;2 アマブレ-&gt;ダブルマチュアード</td><td>18.0倍</td><td>0.99</td></tr><tr><td>三連複</td><td>2-3-4 ダブルマチュアード・アマブレ・ソウルレガシー</td><td>30.4倍</td><td>0.95</td></tr><tr><td>三連単</td><td>3-&gt;7-&gt;2 アマブレ-&gt;マノアヴァレー-&gt;ダブルマチュアード</td><td>58.2倍</td><td>0.88</td></tr></tbody></table></details>
+      <details class='ai-detail' open><summary>AI予想(◎○▲ は総合確率順。「AI予想」列は市場を見ないモデルの評価順)</summary><table class='ai-table'><thead><tr><th></th><th>馬</th><th>AI予想</th><th>総合確率</th><th>予測オッズ</th><th>取得オッズ</th></tr></thead><tbody><tr><td>◎</td><td>2 ダブルマチュアード</td><td>1番手</td><td>25.5%</td><td>10.6倍</td><td>2.7倍</td></tr><tr class='ai-disagree'><td>○</td><td>6 ファイネストラン</td><td>7番手</td><td>14.2%</td><td>42.0倍</td><td>4.1倍</td></tr><tr class='ai-disagree'><td>▲</td><td>5 コナーユキ</td><td>4番手</td><td>14.0%</td><td>14.0倍</td><td>6.5倍</td></tr><tr><td></td><td>3 アマブレ</td><td>2番手</td><td>14.0%</td><td>11.8倍</td><td>7.2倍</td></tr><tr><td></td><td>7 マノアヴァレー</td><td>3番手</td><td>12.9%</td><td>11.9倍</td><td>8.5倍</td></tr><tr class='ai-disagree'><td></td><td>8 ジーティーキンセイ</td><td>5番手</td><td>8.5%</td><td>27.7倍</td><td>10.1倍</td></tr><tr class='ai-disagree'><td></td><td>1 ラッキーグロリー</td><td>8番手</td><td>6.0%</td><td>58.6倍</td><td>11.1倍</td></tr><tr class='ai-disagree'><td></td><td>4 ソウルレガシー</td><td>6番手</td><td>4.9%</td><td>39.8倍</td><td>22.4倍</td></tr></tbody></table></details>
+    </div>
+    
+    <div class="race-block">
+      <div class="race-block-head">12:10 2歳新馬(中山5R)</div>
+      <p class='conf-line'><span class='conf-tag conf-high' title='exp_011: 未勝利/新馬/ダートは win AUC 0.85+(5窓で安定)'>AI精度: 高</span></p>
+      <p class='honmei'>◎本命: 4 ストームセイル</p>
+      
+      <p class='no-rec'>推奨馬券なし</p>
+      <div class='runner-box'><div class='runner-head'>参考買い目(上限外 / 期待値1以上・賭け金なし)</div><table class='ref-table'><thead><tr><th>券種</th><th>買い目</th><th>推定オッズ</th><th>EV</th><th>区分</th></tr></thead><tbody><tr><td>ワイド</td><td>4-13 ストームセイル・ハッピーダイフゴー</td><td>6.4倍</td><td>2.10</td><td class='niche-reason'>期待値1以上(金額推奨対象外)</td></tr></tbody></table></div>
+      <details class='ref-detail'><summary>参考: その他の券種(EV1未満)</summary><table class='ref-table'><thead><tr><th>券種</th><th>候補</th><th>推定オッズ</th><th>EV</th></tr></thead><tbody><tr><td>馬連</td><td>9-13 ジョイナーイメル・ハッピーダイフゴー</td><td>26.5倍</td><td>0.96</td></tr><tr><td>馬単</td><td>13-&gt;7 ハッピーダイフゴー-&gt;ミラベルプラム</td><td>15.9倍</td><td>0.91</td></tr><tr><td>三連複</td><td>4-9-16 ストームセイル・ジョイナーイメル・コールドケース</td><td>61.5倍</td><td>0.90</td></tr><tr><td>三連単</td><td>13-&gt;4-&gt;16 ハッピーダイフゴー-&gt;ストームセイル-&gt;コールドケース</td><td>58.2倍</td><td>0.81</td></tr></tbody></table></details>
+      <details class='ai-detail' open><summary>AI予想(◎○▲ は総合確率順。「AI予想」列は市場を見ないモデルの評価順)</summary><table class='ai-table'><thead><tr><th></th><th>馬</th><th>AI予想</th><th>総合確率</th><th>予測オッズ</th><th>取得オッズ</th></tr></thead><tbody><tr><td>◎</td><td>13 ハッピーダイフゴー</td><td>2番手</td><td>39.8%</td><td>7.5倍</td><td>1.5倍</td></tr><tr><td>○</td><td>4 ストームセイル</td><td>1番手</td><td>14.8%</td><td>6.2倍</td><td>10.1倍</td></tr><tr><td>▲</td><td>7 ミラベルプラム</td><td>3番手</td><td>10.9%</td><td>9.4倍</td><td>13.3倍</td></tr><tr class='ai-disagree'><td></td><td>16 コールドケース</td><td>4番手</td><td>7.1%</td><td>24.4倍</td><td>13.4倍</td></tr><tr class='ai-disagree'><td></td><td>1 レジュイサンス</td><td>6番手</td><td>4.0%</td><td>48.9倍</td><td>18.9倍</td></tr><tr class='ai-disagree'><td></td><td>9 ジョイナーイメル</td><td>5番手</td><td>3.7%</td><td>36.8倍</td><td>33.7倍</td></tr><tr class='ai-disagree'><td></td><td>12 ホワットアデイ</td><td>10番手</td><td>3.4%</td><td>102.0倍</td><td>17.4倍</td></tr><tr class='ai-disagree'><td></td><td>8 スリールドゥジョワ</td><td>13番手</td><td>3.2%</td><td>126.1倍</td><td>18.0倍</td></tr></tbody></table></details>
+    </div>
+    
+    <div class="race-block">
+      <div class="race-block-head">12:20 2歳新馬(阪神5R)</div>
+      <p class='conf-line'><span class='conf-tag conf-high' title='exp_011: 未勝利/新馬/ダートは win AUC 0.85+(5窓で安定)'>AI精度: 高</span></p>
+      <p class='honmei'>◎本命: 3 エルヴォヤージュ</p>
+      
+      <p class='no-rec'>推奨馬券なし</p>
+      <div class='runner-box'><div class='runner-head'>参考買い目(上限外 / 期待値1以上・賭け金なし)</div><table class='ref-table'><thead><tr><th>券種</th><th>買い目</th><th>推定オッズ</th><th>EV</th><th>区分</th></tr></thead><tbody><tr><td>ワイド</td><td>3-5 エルヴォヤージュ・レッドパセオ</td><td>9.8倍</td><td>2.26</td><td class='niche-reason'>期待値1以上(金額推奨対象外)</td></tr></tbody></table></div>
+      <details class='ref-detail'><summary>参考: その他の券種(EV1未満)</summary><table class='ref-table'><thead><tr><th>券種</th><th>候補</th><th>推定オッズ</th><th>EV</th></tr></thead><tbody><tr><td>馬連</td><td>3-5 エルヴォヤージュ・レッドパセオ</td><td>9.0倍</td><td>0.91</td></tr><tr><td>馬単</td><td>3-&gt;5 エルヴォヤージュ-&gt;レッドパセオ</td><td>16.0倍</td><td>0.98</td></tr><tr><td>三連複</td><td>1-3-5 ユウジョウノアカシ・エルヴォヤージュ・レッドパセオ</td><td>55.6倍</td><td>0.84</td></tr><tr><td>三連単</td><td>3-&gt;5-&gt;7 エルヴォヤージュ-&gt;レッドパセオ-&gt;ラストハピ</td><td>91.8倍</td><td>0.83</td></tr></tbody></table></details>
+      <details class='ai-detail' open><summary>AI予想(◎○▲ は総合確率順。「AI予想」列は市場を見ないモデルの評価順)</summary><table class='ai-table'><thead><tr><th></th><th>馬</th><th>AI予想</th><th>総合確率</th><th>予測オッズ</th><th>取得オッズ</th></tr></thead><tbody><tr><td>◎</td><td>3 エルヴォヤージュ</td><td>1番手</td><td>32.9%</td><td>2.9倍</td><td>2.2倍</td></tr><tr><td>○</td><td>10 ライオンダンシャク</td><td>3番手</td><td>14.0%</td><td>7.0倍</td><td>4.9倍</td></tr><tr class='ai-disagree'><td>▲</td><td>2 グンフィエズル</td><td>8番手</td><td>10.5%</td><td>25.3倍</td><td>5.6倍</td></tr><tr><td></td><td>5 レッドパセオ</td><td>2番手</td><td>9.7%</td><td>7.0倍</td><td>10.4倍</td></tr><tr class='ai-disagree'><td></td><td>7 ラストハピ</td><td>4番手</td><td>7.0%</td><td>9.3倍</td><td>15.9倍</td></tr><tr class='ai-disagree'><td></td><td>6 フラムルージュ</td><td>6番手</td><td>6.1%</td><td>12.0倍</td><td>18.4倍</td></tr><tr class='ai-disagree'><td></td><td>11 ジュディスクイーン</td><td>7番手</td><td>5.5%</td><td>17.7倍</td><td>17.6倍</td></tr><tr class='ai-disagree'><td></td><td>4 ジョーシュタルク</td><td>5番手</td><td>5.1%</td><td>9.5倍</td><td>31.7倍</td></tr></tbody></table></details>
+    </div>
+    
+    <div class="race-block">
+      <div class="race-block-head">12:30 3歳以上1勝クラス(中京6R)</div>
+      <p class='conf-line'><span class='conf-tag conf-high' title='exp_011: 未勝利/新馬/ダートは win AUC 0.85+(5窓で安定)'>AI精度: 高</span></p>
+      <p class='honmei'>◎本命: 6 アメリカンビヨンド</p>
+      
+      <p class='no-rec'>推奨馬券なし</p>
+      <div class='runner-box'><div class='runner-head'>参考買い目(上限外 / 期待値1以上・賭け金なし)</div><table class='ref-table'><thead><tr><th>券種</th><th>買い目</th><th>推定オッズ</th><th>EV</th><th>区分</th></tr></thead><tbody><tr><td>ワイド</td><td>5-6 ビスケットアソート・アメリカンビヨンド</td><td>5.8倍</td><td>2.03</td><td class='niche-reason'>期待値1以上(金額推奨対象外)</td></tr></tbody></table></div>
+      <details class='ref-detail'><summary>参考: その他の券種(EV1未満)</summary><table class='ref-table'><thead><tr><th>券種</th><th>候補</th><th>推定オッズ</th><th>EV</th></tr></thead><tbody><tr><td>馬連</td><td>10-12 パヴィーア・サンライズジュピタ</td><td>18.8倍</td><td>0.88</td></tr><tr><td>馬単</td><td>5-&gt;10 ビスケットアソート-&gt;パヴィーア</td><td>12.4倍</td><td>0.87</td></tr><tr><td>三連複</td><td>5-6-7 ビスケットアソート・アメリカンビヨンド・ジーティートゥルー</td><td>61.0倍</td><td>0.97</td></tr><tr><td>三連単</td><td>5-&gt;6-&gt;12 ビスケットアソート-&gt;アメリカンビヨンド-&gt;サンライズジュピタ</td><td>61.2倍</td><td>0.83</td></tr></tbody></table></details>
+      <details class='ai-detail' open><summary>AI予想(◎○▲ は総合確率順。「AI予想」列は市場を見ないモデルの評価順)</summary><table class='ai-table'><thead><tr><th></th><th>馬</th><th>AI予想</th><th>総合確率</th><th>予測オッズ</th><th>取得オッズ</th></tr></thead><tbody><tr><td>◎</td><td>6 アメリカンビヨンド</td><td>1番手</td><td>19.3%</td><td>3.3倍</td><td>5.2倍</td></tr><tr class='ai-disagree'><td>○</td><td>4 ダイイズキャスト</td><td>5番手</td><td>19.0%</td><td>16.4倍</td><td>2.9倍</td></tr><tr><td>▲</td><td>5 ビスケットアソート</td><td>2番手</td><td>17.5%</td><td>3.6倍</td><td>5.6倍</td></tr><tr><td></td><td>10 パヴィーア</td><td>3番手</td><td>12.2%</td><td>4.2倍</td><td>12.4倍</td></tr><tr class='ai-disagree'><td></td><td>12 サンライズジュピタ</td><td>4番手</td><td>7.7%</td><td>10.9倍</td><td>11.4倍</td></tr><tr class='ai-disagree'><td></td><td>7 ジーティートゥルー</td><td>9番手</td><td>5.8%</td><td>46.1倍</td><td>9.7倍</td></tr><tr class='ai-disagree'><td></td><td>8 シュークリーム</td><td>7番手</td><td>4.9%</td><td>31.7倍</td><td>11.9倍</td></tr><tr class='ai-disagree'><td></td><td>11 メイプルギャング</td><td>6番手</td><td>4.5%</td><td>14.5倍</td><td>25.0倍</td></tr></tbody></table></details>
+    </div>
+    
+    <div class="race-block">
+      <div class="race-block-head">12:40 2歳新馬(中山6R)</div>
+      <p class='conf-line'><span class='conf-tag conf-high' title='exp_011: 未勝利/新馬/ダートは win AUC 0.85+(5窓で安定)'>AI精度: 高</span></p>
+      <p class='honmei'>◎本命: 1 エキサイトジャック</p>
+      
+      <p class='no-rec'>推奨馬券なし</p>
+      <div class='runner-box'><div class='runner-head'>参考買い目(上限外 / 期待値1以上・賭け金なし)</div><table class='ref-table'><thead><tr><th>券種</th><th>買い目</th><th>推定オッズ</th><th>EV</th><th>区分</th></tr></thead><tbody><tr><td>三連単</td><td>1-&gt;4-&gt;9 エキサイトジャック-&gt;ディジェイトシクン-&gt;アイアンペトラ</td><td>30.7倍</td><td>1.06</td><td class='niche-reason'>期待値1以上(金額推奨対象外)</td></tr><tr><td>ワイド</td><td>1-4 エキサイトジャック・ディジェイトシクン</td><td>4.3倍</td><td>2.42</td><td class='niche-reason'>期待値1以上(金額推奨対象外)</td></tr></tbody></table></div>
+      <details class='ref-detail'><summary>参考: その他の券種(EV1未満)</summary><table class='ref-table'><thead><tr><th>券種</th><th>候補</th><th>推定オッズ</th><th>EV</th></tr></thead><tbody><tr><td>馬連</td><td>4-9 ディジェイトシクン・アイアンペトラ</td><td>17.8倍</td><td>0.89</td></tr><tr><td>馬単</td><td>1-&gt;9 エキサイトジャック-&gt;アイアンペトラ</td><td>21.6倍</td><td>0.96</td></tr><tr><td>三連複</td><td>4-7-11 ディジェイトシクン・ワンダーストーリー・キープユアサイト</td><td>64.9倍</td><td>0.87</td></tr></tbody></table></details>
+      <details class='ai-detail' open><summary>AI予想(◎○▲ は総合確率順。「AI予想」列は市場を見ないモデルの評価順)</summary><table class='ai-table'><thead><tr><th></th><th>馬</th><th>AI予想</th><th>総合確率</th><th>予測オッズ</th><th>取得オッズ</th></tr></thead><tbody><tr><td>◎</td><td>1 エキサイトジャック</td><td>1番手</td><td>23.1%</td><td>6.0倍</td><td>4.6倍</td></tr><tr><td>○</td><td>4 ディジェイトシクン</td><td>2番手</td><td>19.8%</td><td>7.3倍</td><td>5.4倍</td></tr><tr class='ai-disagree'><td>▲</td><td>2 トーケンギムレット</td><td>5番手</td><td>14.6%</td><td>53.6倍</td><td>3.8倍</td></tr><tr class='ai-disagree'><td></td><td>9 アイアンペトラ</td><td>4番手</td><td>11.6%</td><td>41.4倍</td><td>5.4倍</td></tr><tr><td></td><td>11 キープユアサイト</td><td>3番手</td><td>9.5%</td><td>23.4倍</td><td>9.1倍</td></tr><tr class='ai-disagree'><td></td><td>10 サクラベリール</td><td>8番手</td><td>8.3%</td><td>74.0倍</td><td>6.9倍</td></tr><tr class='ai-disagree'><td></td><td>7 ワンダーストーリー</td><td>6番手</td><td>4.1%</td><td>68.9倍</td><td>19.0倍</td></tr><tr class='ai-disagree'><td></td><td>3 ノーブルスティール</td><td>7番手</td><td>2.7%</td><td>72.8倍</td><td>38.5倍</td></tr></tbody></table></details>
+    </div>
+    
+    <div class="race-block">
+      <div class="race-block-head">12:50 2歳新馬(阪神6R)</div>
+      <p class='conf-line'><span class='conf-tag conf-high' title='exp_011: 未勝利/新馬/ダートは win AUC 0.85+(5窓で安定)'>AI精度: 高</span></p>
+      <p class='honmei'>◎本命: 9 イグニスノビリス</p>
+      
+      <p class='no-rec'>推奨馬券なし</p>
+      <div class='runner-box'><div class='runner-head'>参考買い目(上限外 / 期待値1以上・賭け金なし)</div><table class='ref-table'><thead><tr><th>券種</th><th>買い目</th><th>推定オッズ</th><th>EV</th><th>区分</th></tr></thead><tbody><tr><td>馬連</td><td>7-9 パンジャベリー・イグニスノビリス</td><td>9.6倍</td><td>1.00</td><td class='niche-reason'>期待値1以上(金額推奨対象外)</td></tr><tr><td>馬単</td><td>7-&gt;9 パンジャベリー-&gt;イグニスノビリス</td><td>20.1倍</td><td>1.02</td><td class='niche-reason'>期待値1以上(金額推奨対象外)</td></tr><tr><td>三連単</td><td>9-&gt;7-&gt;5 イグニスノビリス-&gt;パンジャベリー-&gt;パルクデュレーヴ</td><td>79.2倍</td><td>1.58</td><td class='niche-reason'>期待値1以上(金額推奨対象外)</td></tr><tr><td>ワイド</td><td>7-9 パンジャベリー・イグニスノビリス</td><td>10.4倍</td><td>2.39</td><td class='niche-reason'>期待値1以上(金額推奨対象外)</td></tr></tbody></table></div>
+      <details class='ref-detail'><summary>参考: その他の券種(EV1未満)</summary><table class='ref-table'><thead><tr><th>券種</th><th>候補</th><th>推定オッズ</th><th>EV</th></tr></thead><tbody><tr><td>三連複</td><td>5-7-8 パルクデュレーヴ・パンジャベリー・マテンロウモエ</td><td>47.2倍</td><td>0.89</td></tr></tbody></table></details>
+      <details class='ai-detail' open><summary>AI予想(◎○▲ は総合確率順。「AI予想」列は市場を見ないモデルの評価順)</summary><table class='ai-table'><thead><tr><th></th><th>馬</th><th>AI予想</th><th>総合確率</th><th>予測オッズ</th><th>取得オッズ</th></tr></thead><tbody><tr><td>◎</td><td>2 ベアビッグバン</td><td>3番手</td><td>18.6%</td><td>6.9倍</td><td>3.8倍</td></tr><tr><td>○</td><td>9 イグニスノビリス</td><td>1番手</td><td>14.7%</td><td>4.9倍</td><td>6.9倍</td></tr><tr><td>▲</td><td>7 パンジャベリー</td><td>2番手</td><td>14.3%</td><td>5.9倍</td><td>6.5倍</td></tr><tr class='ai-disagree'><td></td><td>5 パルクデュレーヴ</td><td>4番手</td><td>14.2%</td><td>9.3倍</td><td>5.3倍</td></tr><tr class='ai-disagree'><td></td><td>1 タマモマジェスティ</td><td>5番手</td><td>10.4%</td><td>14.7倍</td><td>7.0倍</td></tr><tr class='ai-disagree'><td></td><td>6 ピエナサーティワン</td><td>8番手</td><td>7.7%</td><td>35.5倍</td><td>8.3倍</td></tr><tr class='ai-disagree'><td></td><td>4 マルスブリッジ</td><td>7番手</td><td>7.4%</td><td>22.0倍</td><td>10.8倍</td></tr><tr class='ai-disagree'><td></td><td>8 マテンロウモエ</td><td>6番手</td><td>4.9%</td><td>23.0倍</td><td>24.5倍</td></tr></tbody></table></details>
+    </div>
+    
+  </section>
+  <p class="subtitle" style="margin-top: 32px;">
+    ※本レポートは予測モデルによる参考情報です。的中・回収を保証するものではありません。
+    IPATへの自動投票は一切行いません。
+  </p>
+</body>
+</html>
